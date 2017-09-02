@@ -31,7 +31,7 @@ Supports skipping of keys using skipFunc callback.</p>
 <a name="new_Config_new"></a>
 
 ### new Config(config, defaults)
-Provides helper functions and meta descriptions for embedded configs.
+Nested configuration wrapper.
 
 
 | Param | Type | Description |
